@@ -19,6 +19,18 @@ layout: default
 </header>
 
 <main class="content" id="content">
+  <section class="section" id="education">
+    <h2 class="section-title">Education</h2>
+    <ul class="simple-list">
+      {% for item in site.data.education %}
+      <li>
+        <span><strong>{{ item.school }}</strong> · {{ item.degree }}</span>
+        <span class="simple-list-date">{{ item.dates }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
   <section class="section" id="experience">
     <h2 class="section-title">Experience</h2>
     {% for entry in site.data.experience %}
