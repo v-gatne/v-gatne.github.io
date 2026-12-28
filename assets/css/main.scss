@@ -273,8 +273,8 @@ img {
 
 .entry {
   display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: 24px;
+  grid-template-columns: 1fr 240px;
+  gap: 28px;
   padding: 20px 0;
   border-bottom: 1px solid var(--border);
 }

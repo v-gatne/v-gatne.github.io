@@ -18,9 +18,6 @@
 - title: Software Development Engineering Intern
   org: Amazon
   dates: Summer 2025
-  images:
-    - src: /images/zon.jpg
-      alt: Amazon internship
   bullets:
     - Designed and implemented a RAG data pipeline integrating Amazon S3, Redshift, and AWS Lambda to dynamically update AI agent knowledge bases for campaign, traffic, and budget data
     - Developed and deployed a Slack-integrated AI assistant using AWS Bedrock, API Gateway, and DynamoDB to streamline campaign performance insights
@@ -30,9 +27,6 @@
 - title: Software Engineering Intern
   org: Booz Allen Hamilton
   dates: Summer 2024
-  images:
-    - src: /images/bah.jpg
-      alt: Intern team
   bullets:
     - Developed a full-stack application utilizing Django and React frameworks, integrated with OpenAI's API
     - Created a synthetic data generation tool, allowing users to request, refine, and access customized datasets
@@ -44,8 +38,6 @@
   org: Carnegie Science
   dates: Summer 2023
   images:
-    - src: /images/suri.jpg
-      alt: AGU presentation
     - src: /images/mik.jpg
       alt: Carnegie Science
   bullets:

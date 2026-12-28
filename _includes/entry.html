@@ -1,12 +1,5 @@
 {% assign entry = include.entry %}
 <article class="entry{% unless entry.images %} no-media{% endunless %}">
-  {% if entry.images %}
-  <div class="entry-media">
-    {% for image in entry.images %}
-    <img src="{{ image.src | relative_url }}" alt="{{ image.alt }}" loading="lazy">
-    {% endfor %}
-  </div>
-  {% endif %}
   <div class="entry-body">
     <h3 class="entry-title">{{ entry.title }}</h3>
     <p class="entry-meta">{% if entry.org %}{{ entry.org }} · {% endif %}{{ entry.dates }}</p>
@@ -26,4 +19,11 @@
     <p class="entry-note">{{ entry.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
     {% endif %}
   </div>
+  {% if entry.images %}
+  <div class="entry-media">
+    {% for image in entry.images %}
+    <img src="{{ image.src | relative_url }}" alt="{{ image.alt }}" loading="lazy">
+    {% endfor %}
+  </div>
+  {% endif %}
 </article>

@@ -25,8 +25,6 @@
 - title: Ultimate Frisbee Data Management System
   dates: Fall 2024
   images:
-    - src: /images/games.png
-      alt: Game film view
     - src: /images/fris.png
       alt: Team statistics view
   bullets:
@@ -38,9 +36,6 @@
 
 - title: Wave Physics Research Team Project
   dates: Spring 2023
-  images:
-    - src: /images/wave.jpg
-      alt: Project poster
   bullets:
     - Collaborated with a research team to develop backend applications and hardware demonstration tools using C and Python
     - Designed and refined interactive physics modules to create engaging and accessible content, incorporating feedback from local schools
