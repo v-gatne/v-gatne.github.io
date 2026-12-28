@@ -392,6 +392,12 @@ img {
   background: var(--bg-elevated);
 }
 
+/* ---------- Free-form text (outside of work) ---------- */
+
+.prose p {
+  margin: 0 0 12px;
+}
+
 /* ---------- Footer ---------- */
 
 .footer {

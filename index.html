@@ -65,4 +65,13 @@ layout: default
     </ul>
   </section>
   {% endif %}
+
+  {% capture outside %}{% include outside-of-work.md %}{% endcapture %}
+  {% assign outside = outside | strip %}
+  {% if outside != "" %}
+  <section class="section prose" id="outside-of-work">
+    <h2 class="section-title">Outside of Work</h2>
+    {{ outside | markdownify }}
+  </section>
+  {% endif %}
 </main>
