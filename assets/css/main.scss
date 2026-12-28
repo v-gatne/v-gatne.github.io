@@ -343,6 +343,55 @@ img {
   font-size: 15px;
 }
 
+/* ---------- Publications ---------- */
+
+.pub-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pub {
+  padding: 12px 0;
+}
+
+.pub p {
+  margin: 0;
+}
+
+.pub-title {
+  font-weight: 600;
+}
+
+.pub-authors {
+  font-size: 15px;
+}
+
+.pub-venue {
+  font-size: 15px;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.pub .pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.pub-links a {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 10px;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.pub-links a:hover {
+  background: var(--bg-elevated);
+}
+
 /* ---------- Footer ---------- */
 
 .footer {

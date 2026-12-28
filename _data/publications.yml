@@ -1,0 +1,14 @@
+# Papers, newest first. Your name (author.pub_name in _config.yml) is bolded automatically.
+#
+# - title: Paper title
+#   authors: [First Author, Vasu Gatne, Last Author]
+#   venue: Conference or journal, year
+#   links:
+#     - label: PDF
+#       url: https://...
+#     - label: arXiv
+#       url: https://arxiv.org/abs/...
+
+- title: "VILLA: Versatile Information Retrieval From Scientific Literature Using Large LAnguage Models"
+  authors: [Blessy Antony, Amartya Dutta, Sneha Aggarwal, Vasu Gatne, Ozan Gökdemir, Samantha Grimes, Adam Lauring, Brian R. Wasik, Anuj Karpatne, T. M. Murali]
+  venue: KDD 2026, AI4Science Track
