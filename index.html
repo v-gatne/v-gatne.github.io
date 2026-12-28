@@ -60,10 +60,14 @@ layout: default
     <h2 class="section-title">Publications</h2>
     <ul class="pub-list">
       {% for pub in site.data.publications %}
-      {% assign me = "<strong>" | append: site.author.pub_name | append: "</strong>" %}
+      {% assign authors = pub.authors | join: ", " %}
+      {% for name in site.author.pub_names %}
+        {% assign bolded = "<strong>" | append: name | append: "</strong>" %}
+        {% assign authors = authors | replace: name, bolded %}
+      {% endfor %}
       <li class="pub">
         <p class="pub-title">{{ pub.title }}</p>
-        <p class="pub-authors">{{ pub.authors | join: ", " | replace: site.author.pub_name, me }}</p>
+        <p class="pub-authors">{{ authors }}</p>
         <p class="pub-venue">{{ pub.venue }}</p>
         {% if pub.links %}
         <p class="pub-links">

@@ -10,8 +10,8 @@ author:
   cv: /images/Gatne_Vasundhara_CV.pdf
   github: v-gatne
   linkedin: vgatne
-  # Name to bold in publication author lists.
-  pub_name: Vasu Gatne
+  # Names to bold in publication author lists.
+  pub_names: [Vasundhara Gatne, Vasu Gatne]
 
 favicon: https://play-lh.googleusercontent.com/xL2hTWOSHoCK0HddHfgRvGfBdZGWLpZssgmvrVadpnny-4TIj989imZlRXeLgNmwYck=w240-h480-rw
 
