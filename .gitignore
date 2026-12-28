@@ -10,3 +10,6 @@ vendor/
 .DS_Store
 Thumbs.db
 *~
+
+# Generated per-machine by bundle install
+Gemfile.lock

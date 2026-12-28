@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+  {% include head.html %}
+  <body>
+    <div class="container">
+      {{ content }}
+
+      <footer>
+        <div>
+          <p class="copyright">© {{ site.author.name }} {{ site.time | date: "%Y" }}</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

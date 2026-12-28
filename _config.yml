@@ -1,0 +1,25 @@
+title: Vasu Gatne
+description: Software engineer and Computer Science graduate student at Virginia Tech.
+url: "https://v-gatne.github.io"
+baseurl: ""
+
+author:
+  name: Vasu Gatne
+  emoji: "🪴"
+  email: vgatne@vt.edu
+  cv: /images/Gatne_Vasundhara_CV.pdf
+  github: v-gatne
+  linkedin: vgatne
+  # Name to bold in publication author lists.
+  pub_name: Vasu Gatne
+
+favicon: https://play-lh.googleusercontent.com/xL2hTWOSHoCK0HddHfgRvGfBdZGWLpZssgmvrVadpnny-4TIj989imZlRXeLgNmwYck=w240-h480-rw
+
+markdown: kramdown
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
+  - .bundle/
