@@ -248,33 +248,40 @@ img {
   border-bottom: 1px solid var(--border);
 }
 
-/* ---------- Simple lists (education) ---------- */
+/* ---------- Education ---------- */
 
-.simple-list {
+.school-list,
+.degree-list {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.simple-list li {
+.school {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px 16px;
+  align-items: flex-start;
+  gap: 16px;
   padding: 6px 0;
-}
-
-.simple-list-main {
-  display: flex;
-  align-items: center;
-  gap: 14px;
 }
 
 .school-logo {
   flex-shrink: 0;
   width: 72px;
   height: auto;
+  margin-top: 2px;
+}
+
+.school-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.degree-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 16px;
+  padding: 2px 0;
 }
 
 /* Maroon logo text is unreadable on the dark background. */
@@ -284,7 +291,7 @@ img {
   padding: 3px 5px;
 }
 
-.simple-list-date {
+.degree-date {
   color: var(--text-muted);
   font-size: 15px;
 }

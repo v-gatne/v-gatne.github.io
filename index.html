@@ -21,14 +21,21 @@ layout: default
 <main class="content" id="content">
   <section class="section" id="education">
     <h2 class="section-title">Education</h2>
-    <ul class="simple-list">
+    <ul class="school-list">
       {% for item in site.data.education %}
-      <li>
-        <span class="simple-list-main">
-          {% if item.logo %}<img class="school-logo" src="{{ item.logo | relative_url }}" alt="">{% endif %}
-          <span><strong>{{ item.school }}</strong> · {{ item.degree }}</span>
-        </span>
-        <span class="simple-list-date">{{ item.dates }}</span>
+      <li class="school">
+        {% if item.logo %}<img class="school-logo" src="{{ item.logo | relative_url }}" alt="">{% endif %}
+        <div class="school-body">
+          <strong>{{ item.school }}</strong>
+          <ul class="degree-list">
+            {% for degree in item.degrees %}
+            <li>
+              <span>{{ degree.name }}</span>
+              <span class="degree-date">{{ degree.dates }}</span>
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
       </li>
       {% endfor %}
     </ul>
