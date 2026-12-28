@@ -72,9 +72,16 @@ layout: default
   {% capture outside %}{% include outside-of-work.md %}{% endcapture %}
   {% assign outside = outside | strip %}
   {% if outside != "" %}
-  <section class="section prose" id="outside-of-work">
+  <section class="section" id="outside-of-work">
     <h2 class="section-title">Outside of Work</h2>
-    {{ outside | markdownify }}
+    <div class="entry">
+      <div class="entry-body prose">
+        {{ outside | markdownify }}
+      </div>
+      <div class="entry-media">
+        <img src="{{ '/images/ghc.jpg' | relative_url }}" alt="Vasu at the Grace Hopper Celebration" loading="lazy">
+      </div>
+    </div>
   </section>
   {% endif %}
 </main>
