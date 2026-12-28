@@ -16,6 +16,13 @@
     - label: DOI
       url: https://dl.acm.org/doi/10.1145/3770855.3819035
 
+- title: Expert-Driven Evaluation Platforms for Scientific Information Extraction Using Large Language Models
+  authors: [Vasundhara Gatne]
+  venue: M.S. Thesis, Virginia Tech · Jul 14, 2026
+  links:
+    - label: VTechWorks
+      url: https://hdl.handle.net/10919/143654
+
 - title: Predicting Exoplanet Occurrence Using Association Analysis
   authors: [Vasundhara Gatne, Michael L. Wong, Anirudh Prabhu]
   venue: The Astronomical Journal, Volume 170, Number 4 · Sep 8, 2025
