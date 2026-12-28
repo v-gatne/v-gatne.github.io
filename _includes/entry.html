@@ -2,7 +2,7 @@
 <article class="entry{% unless entry.images %} no-media{% endunless %}">
   <div class="entry-body">
     <h3 class="entry-title">{{ entry.title }}</h3>
-    <p class="entry-meta">{% if entry.org %}{{ entry.org }} · {% endif %}{{ entry.dates }}</p>
+    <p class="entry-meta">{% if entry.logo %}<img class="org-logo" src="{{ entry.logo | relative_url }}" alt="">{% endif %}{% if entry.org %}{{ entry.org }} · {% endif %}{{ entry.dates }}</p>
     {% if entry.description %}
     <p class="entry-description">{{ entry.description | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
     {% endif %}

@@ -284,8 +284,9 @@ img {
   padding: 2px 0;
 }
 
-/* Maroon logo text is unreadable on the dark background. */
-[data-theme="dark"] .school-logo {
+/* Most logos are dark or maroon and unreadable on the dark background. */
+[data-theme="dark"] .school-logo,
+[data-theme="dark"] .org-logo {
   background: #f4f4f5;
   border-radius: 6px;
   padding: 3px 5px;
@@ -336,6 +337,18 @@ img {
   margin: 2px 0 10px;
   color: var(--text-muted);
   font-size: 15px;
+}
+
+.org-logo {
+  height: 28px;
+  width: auto;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+[data-theme="dark"] .org-logo {
+  padding: 2px 4px;
+  border-radius: 4px;
 }
 
 .entry-description {

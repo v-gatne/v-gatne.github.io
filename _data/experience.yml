@@ -4,12 +4,14 @@
 
 - title: AI Engineer
   org: PwC · New York, NY
+  logo: /images/logos/pwc.png
   dates: October 2026 - Present
   description: Part of AI Labs within PwC's Commercial Tech & Innovation (CT&I) group, where I help transform business processes using AI. My work focuses on designing and building AI agents and agentic workflows that streamline how teams operate.
   skills: [AI Agents, LangGraph, MCPs]
 
 - title: Graduate Research Assistant
   org: NSF COMPASS Center @ Virginia Tech
+  logo: /images/logos/compass.png
   dates: January 2025 - August 2026
   images:
     - src: /images/COMPASS2.JPG
@@ -24,6 +26,7 @@
 
 - title: Software Development Engineering Intern
   org: Amazon
+  logo: /images/logos/amazon.png
   dates: Summer 2025
   bullets:
     - Designed and implemented a RAG data pipeline integrating Amazon S3, Redshift, and AWS Lambda to dynamically update AI agent knowledge bases for campaign, traffic, and budget data
@@ -33,6 +36,7 @@
 
 - title: Software Engineering Intern
   org: Booz Allen Hamilton
+  logo: /images/logos/booz-allen.png
   dates: Summer 2024
   bullets:
     - Developed a full-stack application utilizing Django and React frameworks, integrated with OpenAI's API
@@ -43,6 +47,7 @@
 
 - title: Data Science Intern
   org: Carnegie Science
+  logo: /images/logos/carnegie.png
   dates: Summer 2023
   images:
     - src: /images/mik.jpg
