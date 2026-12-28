@@ -1,0 +1,24 @@
+{% assign entry = include.entry %}
+<div class="project">
+  {% if entry.images %}
+  <div class="image-box">
+    {% for image in entry.images %}
+    <img src="{{ image.src | relative_url }}" alt="{{ image.alt }}">
+    {% endfor %}
+  </div>
+  {% endif %}
+  <h2>{{ entry.title }}{% if entry.org %} - {{ entry.org }}{% endif %}</h2>
+  <h3>{{ entry.dates }}</h3>
+  <p class="description">
+    {% for bullet in entry.bullets %}
+    • {{ bullet | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+    <br>
+    {% endfor %}
+    • <em>{{ entry.skills | join: ' - ' }}</em>
+    {% if entry.note %}
+    <br>
+    <br>
+    {{ entry.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+    {% endif %}
+  </p>
+</div>

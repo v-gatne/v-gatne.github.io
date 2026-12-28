@@ -1,0 +1,48 @@
+# Projects, newest first.
+# Bullets and notes support Markdown, e.g. [link text](https://...).
+
+- title: Advancing Automated Security Testing through RAG and Vulnerability Knowledge Integration
+  dates: Fall 2025
+  bullets:
+    - Architected a Retrieval-Augmented Generation (RAG) pipeline using the DSPy framework to automate the generation of executable security tests, reducing developer reliance on high-false-positive scanning tools
+    - Engineered a multi-source context retrieval system that integrates structured vulnerability data (NVD API/CVE records) with project-specific codebase metadata to ground LLM outputs in real-world security contexts
+    - Implemented structured prompting strategies to ensure the consistent generation of complex JUnit test classes, including specific gadget payloads for deserialization, XML injection, and archive-processing vulnerabilities
+  skills: [Python, DSPy, Maven, Docker, Jupyter Notebook, Git]
+  note: View [project code](https://github.com/v-gatne/RAGTestGen) 🔐
+
+- title: Interpretable Machine Learning for Diabetes Prediction
+  dates: Spring 2025
+  images:
+    - src: /images/vturcs_winners.png
+      alt: Capstone team
+  bullets:
+    - Built a machine learning pipeline to predict diabetes diagnoses using demographic, lifestyle, and medical history data from a Kaggle dataset
+    - Engineered and preprocessed data, trained and evaluated multiple models, and optimized performance for accurate binary classification
+    - Presented the project at the VTURCS Symposium, earning 3rd Place for the Capstone Award
+  skills: [Python, Pandas, Scikit-learn, Matplotlib, Jupyter Notebook, Git]
+  note: View [project website](https://sites.google.com/vt.edu/diabetes-prediction) 🧑‍⚕️
+
+- title: Ultimate Frisbee Data Management System
+  dates: Fall 2024
+  images:
+    - src: /images/games.png
+      alt: Game film view
+    - src: /images/fris.png
+      alt: Team statistics view
+  bullets:
+    - Developed an application for Ultimate Frisbee teams to streamline game film storage, clip creation, and team/player statistics tracking
+    - Implemented functionality for user authentication, including login, registration, secure password storage, and profile management
+    - Developed admin tools for access control and collaboration between users
+  skills: [Python, Flask, React, JavaScript, HTML, CSS, SQLite, Git]
+  note: View [project code](https://git.cs.vt.edu/vgatne/ultimate-db/-/tree/merged?ref_type=heads) 👩‍💻
+
+- title: Wave Physics Research Team Project
+  dates: Spring 2023
+  images:
+    - src: /images/wave.jpg
+      alt: Project poster
+  bullets:
+    - Collaborated with a research team to develop backend applications and hardware demonstration tools using C and Python
+    - Designed and refined interactive physics modules to create engaging and accessible content, incorporating feedback from local schools
+  skills: [C, Python, Raspberry Pi, Pd-L2Ork]
+  note: Check out the project's [website](https://l2ork.music.vt.edu/main/make-your-own-l2ork/software/) 🎛️

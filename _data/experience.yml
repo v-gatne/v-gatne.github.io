@@ -1,0 +1,58 @@
+# Work and research experience, newest first.
+# Bullets and notes support Markdown, e.g. [link text](https://...).
+
+- title: Graduate Research Assistant
+  org: NSF COMPASS Center @ Virginia Tech
+  dates: January 2025 - Present
+  images:
+    - src: /images/COMPASS2.JPG
+      alt: COMPASS lab group
+  bullets:
+    - Developed and deployed a full-stack web application for LLM evaluation research using React, Django REST Framework, and PostgreSQL, containerized with Docker and orchestrated on Kubernetes
+    - Built scalable ETL pipelines for processing large-scale LLM output datasets with automated data ingestion workflows and real-time analytics dashboards
+    - Collaborated closely with virologists and domain experts to design AI-driven workflows for scientific information extraction from biomedical literature to support analysis of zoonotic mutations in viral protein sequences
+    - Optimized the RAG pipeline by re-engineering DSPy program logic and signatures; implemented a post-processing layer to improve output structure
+  skills: [Python, Django, React, RAG, DSPy, PostgreSQL, Docker, Kubernetes, Git]
+  note: Check out this [spotlight article](https://www.nsf.gov/news/special_reports/compass/2025/compass-spotlight-vasu-gatne.jsp) about my work with COMPASS! 🧬
+
+- title: Software Development Engineering Intern
+  org: Amazon
+  dates: Summer 2025
+  images:
+    - src: /images/zon.jpg
+      alt: Amazon internship
+  bullets:
+    - Designed and implemented a RAG data pipeline integrating Amazon S3, Redshift, and AWS Lambda to dynamically update AI agent knowledge bases for campaign, traffic, and budget data
+    - Developed and deployed a Slack-integrated AI assistant using AWS Bedrock, API Gateway, and DynamoDB to streamline campaign performance insights
+    - Built robust error-handling, deduplication, and performance testing mechanisms, overall reducing manual monitoring time by 20-30 minutes daily for on-call engineers
+  skills: [Java, TypeScript, AWS Lambda, DynamoDB, Bedrock, Redshift, Git]
+
+- title: Software Engineering Intern
+  org: Booz Allen Hamilton
+  dates: Summer 2024
+  images:
+    - src: /images/bah.jpg
+      alt: Intern team
+  bullets:
+    - Developed a full-stack application utilizing Django and React frameworks, integrated with OpenAI's API
+    - Created a synthetic data generation tool, allowing users to request, refine, and access customized datasets
+    - Collaborated with stakeholders to gather and analyze requirements, ensuring the application met diverse user needs
+    - Delivered a final presentation highlighting project outcomes and technical contributions
+  skills: [Django, React, Python, OpenAI API, LangChain, JavaScript, SQLite, Git]
+
+- title: Data Science Intern
+  org: Carnegie Science
+  dates: Summer 2023
+  images:
+    - src: /images/suri.jpg
+      alt: AGU presentation
+    - src: /images/mik.jpg
+      alt: Carnegie Science
+  bullets:
+    - Leveraged machine learning techniques, including association analysis in R, to develop a novel approach for characterizing objects based on multi-dimensional data
+    - Authored and published a research paper detailing the algorithm's results and predictions
+    - Received 3rd place for the university's ICTAS Critical Technology Award for research contributions
+    - Presented findings at the American Geophysical Union (AGU) Fall 2023 conference in San Francisco, CA
+    - Presented at the 245th American Astronomical Society (AAS) Meeting in the Machine Learning Methods section in National Harbor, MD
+  skills: [R, Machine Learning, Data Analysis, Research, Technical Writing, Git]
+  note: View [project code](https://github.com/PrabhuLab/PIE) 🌌

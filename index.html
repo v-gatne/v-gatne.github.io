@@ -5,15 +5,15 @@ layout: default
       <header>
         <div class="wrapper">
           <h1 style="display: flex; align-items: center;">
-            🪴Vasu Gatne
+            {{ site.author.emoji }}{{ site.author.name }}
           </h1>
-            <p class="bio"> Hi everyone, I'm an aspiring software engineer who aims to drive meaningful change through technology. 
-            <br>  
+            <p class="bio"> Hi everyone, I'm an aspiring software engineer who aims to drive meaningful change through technology.
+            <br>
             <br>
             Currently pursuing my Master of Science in Computer Science at Virginia Tech, my work spans creating impactful software applications to collaborating on innovative scientific research.
-            <br>  
             <br>
-            View my CV <a href="images/Gatne_Vasundhara_CV.pdf">here</a> and <a href="https://www.linkedin.com/in/vgatne/">connect</a> with me on LinkedIn!
+            <br>
+            View my CV <a href="{{ site.author.cv | relative_url }}">here</a> and <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">connect</a> with me on LinkedIn!
             </p>
           <div class="buttonBox">
             <a class="myButton" href="#projects">Learn More</a>
@@ -22,158 +22,10 @@ layout: default
       </header>
 
       <main id="projects">
-        <div class="project">
-          <div class="image-box">
-            <img src="images/COMPASS2.JPG" alt="lab group image"/>
-          </div>
-          <h2>Graduate Research Assistant - NSF COMPASS Center @ VT</h2>
-          <h3>January 2025 - Present</h3>
-          <p class="description">
-            • Developed and deployed a full-stack web application for LLM evaluation research using React, Django REST Framework, and PostgreSQL, containerized with Docker and orchestrated on Kubernetes
-            <br>
-            • Built scalable ETL pipelines for processing large-scale LLM output datasets with automated data ingestion workflows and real-time analytics dashboards
-            <br>
-            • Collaborated closely with virologists and domain experts to design AI-driven workflows for scientific information extraction from biomedical literature to support analysis of zoonotic mutations in viral protein sequences
-            <br>
-            • Optimized the RAG pipeline by re-engineering DSPy program logic and signatures; implemented a post-processing layer to improve output structure
-            <br>
-            • <em>Python - Django - React - RAG - DSPy - PostgreSQL - Docker - Kubernetes - Git</em>
-            <br>
-            <br>
-            Check out this <a href="https://www.nsf.gov/news/special_reports/compass/2025/compass-spotlight-vasu-gatne.jsp">spotlight article</a> about my work with COMPASS! 🧬
-          </p>
-        </div>
-        <div class="project">
-          <div class="image-box">
-            <img src="images/zon.jpg" alt="intern image"/>
-          </div>
-          <h2>Software Development Engineering Internship - Amazon</h2>
-          <h3>Summer 2025</h3>
-          <p class="description">
-            • Designed and implemented a RAG data pipeline integrating Amazon S3, Redshift, and AWS Lambda to dynamically update AI agent knowledge bases for campaign, traffic, and budget data
-            <br>
-            • Developed and deployed a Slack-integrated AI assistant using AWS Bedrock, API Gateway, and DynamoDB to streamline campaign performance insights
-            <br>
-            • Built robust error-handling, deduplication, and performance testing mechanisms, overall reducing manual monitoring time by 20-30 minutes daily for on-call engineers
-            <br>
-            • <em>Java - TypeScript - AWS Lambda - DynamoDB - Bedrock - Redshift - Git</em>
-            <br>
-            <br>
-          </p>
-        </div>
-        <div class="project">
-          <h2>Advancing Automated Security Testing through RAG and Vulnerability Knowledge Integration</h2>
-          <h3>Fall 2025</h3>
-          <p class="description">
-            • Architected a Retrieval-Augmented Generation (RAG) pipeline using the DSPy framework to automate the generation of executable security tests, reducing developer reliance on high-false-positive scanning tools
-            <br>
-            • Engineered a multi-source context retrieval system that integrates structured vulnerability data (NVD API/CVE records) with project-specific codebase metadata to ground LLM outputs in real-world security contexts
-            <br>
-            • Implemented structured prompting strategies to ensure the consistent generation of complex JUnit test classes, including specific gadget payloads for deserialization, XML injection, and archive-processing vulnerabilities
-            <br>
-            • <em>Python - DSPy - Maven - Docker - Jupyter Notebook - Git</em>
-            <br>
-            <br>
-            View <a href="https://github.com/v-gatne/RAGTestGen">Project Code</a> 🔐
-          </p>
-        </div>
-        <div class="project">
-          <div class="image-box">
-            <img src="images/vturcs_winners.png" alt="capstone team"/>
-          </div>
-          <h2>Interpretable Machine Learning for Diabetes Prediction</h2>
-          <h3>Spring 2025</h3>
-          <p class="description">
-            • Built a machine learning pipeline to predict diabetes diagnoses using demographic, lifestyle, and medical history data from a Kaggle dataset
-            <br>
-            • Engineered and preprocessed data, trained and evaluated multiple models, and optimized performance for accurate binary classification
-            <br>
-            • Presented the project at the VTURCS Symposium, earning 3rd Place for the Capstone Award
-            <br>
-            • <em>Python - Pandas - Scikit-learn - Matplotlib - Jupyter Notebook - Git</em>
-            <br>
-            <br>
-            View <a href="https://sites.google.com/vt.edu/diabetes-prediction">Project Website</a> 🧑‍⚕️
-          </p>
-        </div>
-        <div class="project">
-          <div class="image-box">
-            <img src="images/bah.jpg" alt="Intern Team"/>
-          </div>
-          <h2>Software Engineering Internship - Booz Allen Hamilton</h2>
-          <h3>Summer 2024</h3>
-          <p class="description">
-            • Developed a full-stack application utilizing Django and React frameworks, integrated with OpenAI's API.
-            <br>
-            • Created a synthetic data generation tool, allowing users to request, refine, and access customized datasets.
-            <br>
-            • Collaborated with stakeholders to gather and analyze requirements, ensuring the application met diverse user needs.
-            <br>
-            • Delivered a final presentation highlighting project outcomes and technical contributions.
-            <br>
-            • <em>Django - React - Python - OpenAI API - LangChain - JavaScript - SQLite - Git</em>
-          </p>
-        </div>
-        <div class="project">
-          <div class="image-box">
-            <img src="images/suri.jpg" alt="AGU Presentation">
-            <img src="images/mik.jpg" alt="Additional Image">
-          </div>
-          <h2>Data Science Internship - Carnegie Science</h2>
-          <h3>Summer 2023</h3>
-          <p class="description">
-            • Leveraged machine learning techniques, including association analysis in R, to develop a novel approach for characterizing objects based on multi-dimensional data
-            <br>
-            • Authored and published a research paper detailing the algorithm's results and predictions
-            <br>
-            • Received 3rd place for university's ICTAS Critical Technology Award for research contributions
-            <br>
-            • Presented findings at the American Geophysical Union (AGU) Fall 2023 conference in San Francisco, CA
-            <br>
-            • Presented at the 245th American Astronomical Society (AAS) Meeting in the Machine Learning Methods section in National Harbor, MD
-            <br>
-            • <em>R - Machine Learning - Data Analysis - Research - Technical Writing - Git</em>
-            <br>
-            <br>
-            View <a href="https://github.com/PrabhuLab/PIE">Project Code</a> 🌌
-          <br>
-          </p>
-        </div>
-        <div class="project">
-          <div class="image-box">
-            <img src="images/games.png" alt="wave">
-            <img src="images/fris.png" alt="fris">
-          </div>
-          <h2>Ultimate Frisbee Data Management System</h2>
-          <h3>Fall 2024</h3>
-          <p class="description">
-            • Developed an application for Ultimate Frisbee Teams to streamline game film storage, clip creation, and team/player statistics tracking.
-            <br>
-            • Implemented functionality for user authentication, including login, registration, secure password storage, and profile management.
-            <br>
-            • Developed admin tools for access control and  collaboration between users
-            <br>
-            • <em>Python - Flask - React - JavaScript - HTML - CSS - SQLite - Git</em>
-            <br>
-            <br>
-            View <a href="https://git.cs.vt.edu/vgatne/ultimate-db/-/tree/merged?ref_type=heads">Project Code</a> 👩‍💻
-          </p>     
-        </div>
-        <div class="project">
-          <div class="image-box">
-            <img src="images/wave.jpg" alt="poster"/>
-          </div>
-          <h2>Wave Physics Research Team Project</h2>
-          <h3>Spring 2023</h3>
-          <p class="description">
-            • Collaborated with a research team to develop backend applications and hardware demonstration tools using C and Python.
-            <br>
-            • Designed and refined interactive physics modules to create engaging and accessible content, incorperating feedback from local schools.
-            <br>
-            • <em>C - Python - Raspberry Pi -  Pd-L2Ork</em>
-            <br>
-            <br>
-            Check out the project's <a href="https://l2ork.music.vt.edu/main/make-your-own-l2ork/software/">website</a> 🎛️ 
-          </p>
-        </div>
+        {% for entry in site.data.experience %}
+          {% include entry.html entry=entry %}
+        {% endfor %}
+        {% for entry in site.data.projects %}
+          {% include entry.html entry=entry %}
+        {% endfor %}
       </main>
