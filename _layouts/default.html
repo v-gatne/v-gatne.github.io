@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
   {% include head.html %}
-  <body>
-    <div class="container">
-      {{ content }}
+  <body id="top">
+    {% include navbar.html %}
 
-      <footer>
-        <div>
-          <p class="copyright">© {{ site.author.name }} {{ site.time | date: "%Y" }}</p>
-        </div>
-      </footer>
-    </div>
+    {{ content }}
+
+    <footer class="footer">
+      <p>© {{ site.author.name }} {{ site.time | date: "%Y" }}</p>
+    </footer>
+
+    <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
   </body>
 </html>

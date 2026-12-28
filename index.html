@@ -2,30 +2,34 @@
 layout: default
 ---
 
-      <header>
-        <div class="wrapper">
-          <h1 style="display: flex; align-items: center;">
-            {{ site.author.emoji }}{{ site.author.name }}
-          </h1>
-            <p class="bio"> Hi everyone, I'm an aspiring software engineer who aims to drive meaningful change through technology.
-            <br>
-            <br>
-            Currently pursuing my Master of Science in Computer Science at Virginia Tech, my work spans creating impactful software applications to collaborating on innovative scientific research.
-            <br>
-            <br>
-            View my CV <a href="{{ site.author.cv | relative_url }}">here</a> and <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">connect</a> with me on LinkedIn!
-            </p>
-          <div class="buttonBox">
-            <a class="myButton" href="#projects">Learn More</a>
-          </div>
-        </div>
-      </header>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>{{ site.author.emoji }} {{ site.author.name }}</h1>
+    <p class="bio">
+      Hi everyone, I'm an aspiring software engineer who aims to drive meaningful change through technology.
+    </p>
+    <p class="bio">
+      Currently pursuing my Master of Science in Computer Science at Virginia Tech, my work spans creating impactful software applications to collaborating on innovative scientific research.
+    </p>
+    {% include social-links.html %}
+    <div class="button-box">
+      <a class="learn-more" href="#content">Learn More</a>
+    </div>
+  </div>
+</header>
 
-      <main id="projects">
-        {% for entry in site.data.experience %}
-          {% include entry.html entry=entry %}
-        {% endfor %}
-        {% for entry in site.data.projects %}
-          {% include entry.html entry=entry %}
-        {% endfor %}
-      </main>
+<main class="content" id="content">
+  <section class="section" id="experience">
+    <h2 class="section-title">Experience</h2>
+    {% for entry in site.data.experience %}
+      {% include entry.html entry=entry %}
+    {% endfor %}
+  </section>
+
+  <section class="section" id="projects">
+    <h2 class="section-title">Projects</h2>
+    {% for entry in site.data.projects %}
+      {% include entry.html entry=entry %}
+    {% endfor %}
+  </section>
+</main>

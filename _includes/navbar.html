@@ -1,0 +1,11 @@
+{% assign first_name = site.author.name | split: " " | first %}
+{% assign rest_of_name = site.author.name | remove_first: first_name %}
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a class="navbar-brand" href="{{ '/' | relative_url }}#top"><strong>{{ first_name }}</strong>{{ rest_of_name }}</a>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+      <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+    </button>
+  </div>
+</nav>

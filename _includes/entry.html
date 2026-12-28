@@ -1,24 +1,29 @@
 {% assign entry = include.entry %}
-<div class="project">
+<article class="entry{% unless entry.images %} no-media{% endunless %}">
   {% if entry.images %}
-  <div class="image-box">
+  <div class="entry-media">
     {% for image in entry.images %}
-    <img src="{{ image.src | relative_url }}" alt="{{ image.alt }}">
+    <img src="{{ image.src | relative_url }}" alt="{{ image.alt }}" loading="lazy">
     {% endfor %}
   </div>
   {% endif %}
-  <h2>{{ entry.title }}{% if entry.org %} - {{ entry.org }}{% endif %}</h2>
-  <h3>{{ entry.dates }}</h3>
-  <p class="description">
-    {% for bullet in entry.bullets %}
-    • {{ bullet | markdownify | remove: '<p>' | remove: '</p>' | strip }}
-    <br>
-    {% endfor %}
-    • <em>{{ entry.skills | join: ' - ' }}</em>
-    {% if entry.note %}
-    <br>
-    <br>
-    {{ entry.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+  <div class="entry-body">
+    <h3 class="entry-title">{{ entry.title }}</h3>
+    <p class="entry-meta">{% if entry.org %}{{ entry.org }} · {% endif %}{{ entry.dates }}</p>
+    {% if entry.bullets %}
+    <ul class="entry-bullets">
+      {% for bullet in entry.bullets %}
+      <li>{{ bullet | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+      {% endfor %}
+    </ul>
     {% endif %}
-  </p>
-</div>
+    {% if entry.skills %}
+    <ul class="tags">
+      {% for skill in entry.skills %}<li>{{ skill }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    {% if entry.note %}
+    <p class="entry-note">{{ entry.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    {% endif %}
+  </div>
+</article>
