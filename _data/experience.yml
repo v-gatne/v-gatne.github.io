@@ -1,5 +1,12 @@
 # Work and research experience, newest first.
-# Bullets and notes support Markdown, e.g. [link text](https://...).
+# Use `description` for a short paragraph, `bullets` for a list, or both.
+# Descriptions, bullets, and notes support Markdown, e.g. [link text](https://...).
+
+- title: AI Engineer
+  org: PwC · New York, NY
+  dates: October 2026 - Present
+  description: Part of AI Labs / CT&I, helping transform processes using AI.
+  skills: [AI Agents, LangGraph, MCPs]
 
 - title: Graduate Research Assistant
   org: NSF COMPASS Center @ Virginia Tech
