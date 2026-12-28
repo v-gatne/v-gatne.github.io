@@ -1,9 +1,11 @@
-# Degrees, newest first.
+# Degrees, newest first. `logo` is optional.
 
 - school: Virginia Tech
+  logo: /images/vt-logo.png
   degree: M.S. in Computer Science
   dates: Aug. 2024 - May 2026
 
 - school: Virginia Tech
+  logo: /images/vt-logo.png
   degree: B.S. in Computer Science, Minor in Mathematics
   dates: Aug. 2021 - May 2025

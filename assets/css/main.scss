@@ -259,9 +259,29 @@ img {
 .simple-list li {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
   gap: 4px 16px;
   padding: 6px 0;
+}
+
+.simple-list-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.school-logo {
+  flex-shrink: 0;
+  width: 72px;
+  height: auto;
+}
+
+/* Maroon logo text is unreadable on the dark background. */
+[data-theme="dark"] .school-logo {
+  background: #f4f4f5;
+  border-radius: 6px;
+  padding: 3px 5px;
 }
 
 .simple-list-date {

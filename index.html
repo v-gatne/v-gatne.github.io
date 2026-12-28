@@ -24,7 +24,10 @@ layout: default
     <ul class="simple-list">
       {% for item in site.data.education %}
       <li>
-        <span><strong>{{ item.school }}</strong> · {{ item.degree }}</span>
+        <span class="simple-list-main">
+          {% if item.logo %}<img class="school-logo" src="{{ item.logo | relative_url }}" alt="">{% endif %}
+          <span><strong>{{ item.school }}</strong> · {{ item.degree }}</span>
+        </span>
         <span class="simple-list-date">{{ item.dates }}</span>
       </li>
       {% endfor %}
